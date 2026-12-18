@@ -1,0 +1,10 @@
+# Python 3.10+ with tkinter (Tk) support
+numpy
+matplotlib
+yfinance
+websocket-client
+
+# Optional data sources (only if you have the licence/account)
+# ibapi        # Interactive Brokers - install from IB's TWS API download
+# blpapi       # Bloomberg Terminal Desktop API
+# lseg-data    # LSEG Workspace

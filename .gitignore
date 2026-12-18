@@ -1,0 +1,14 @@
+# Environment / caches
+.venv/
+__pycache__/
+*.pyc
+.regime_desk.backup_*.py
+
+# Private notes
+state.md
+
+# Original course material (not my code)
+final_product.py
+shell_code.py
+video_code.py
+YouTube_Video_Link.txt
